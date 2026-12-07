@@ -72,4 +72,4 @@ Open the notebooks in `notebooks/` in Google Colab and run them in order, 00 to 
 
 ## Authors
 
-Islah (Isla) Haoues and Baker Huseyin, Department of Computer Engineering, Bahçeşehir University. Full write-up: [the report](report/Reinforcement%20Learning%20Task%20Scheduling%20Report.pdf).
+Isla Haoues and Baker Husein, Department of Computer Engineering, Bahçeşehir University. Full write-up: [the report](report/Reinforcement%20Learning%20Task%20Scheduling%20Report.pdf).
